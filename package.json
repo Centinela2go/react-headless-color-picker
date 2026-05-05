@@ -1,0 +1,33 @@
+{
+    "name": "react-headless-color-picker",
+    "version": "1.0.0",
+    "description": "Headless React color picker",
+    "main": "./dist/index.js",
+    "module": "./dist/index.mjs",
+    "types": "./dist/index.d.ts",
+    "files": [
+        "dist"
+    ],
+    "scripts": {
+        "build": "tsup",
+        "dev": "tsup --watch",
+        "prepublishOnly": "pnpm build"
+    },
+    "peerDependencies": {
+        "react": ">=18",
+        "react-dom": ">=18"
+    },
+    "keywords": [
+        "react",
+        "color-picker",
+        "headless-ui",
+        "typescript"
+    ],
+    "license": "MIT",
+    "devDependencies": {
+        "@types/react": "^19.2.14",
+        "react": "^19.2.5",
+        "tsup": "^8.5.1",
+        "typescript": "^6.0.3"
+    }
+}
