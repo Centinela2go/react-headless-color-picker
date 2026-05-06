@@ -1,5 +1,3 @@
-export * from "./components/ColorPicker";
-export * from "./components/HexColorPicker";
 export * from "./components/Hue";
 export * from "./components/Saturation";
 export * from "./components/Alpha";
