@@ -172,7 +172,7 @@ export default function App() {
 
 Customize the UI however you want — modern, minimal, enterprise, branded, playful, or advanced.
 
-![alt text](image-2.png)
+![alt text](image.png)
 
 ---
 
