@@ -8,6 +8,19 @@
     "files": [
         "dist"
     ],
+    "author": {
+        "name": "Orlando Cana",
+        "url": "https://github.com/Centinela2go"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/Centinela2go/react-headless-color-picker.git"
+    },
+    "homepage": "https://github.com/Centinela2go/react-headless-color-picker",
+    "bugs": {
+        "url": "https://github.com/Centinela2go/react-headless-color-picker/issues"
+    },
+    "funding": "https://github.com/sponsors/Centinela2go",
     "scripts": {
         "build": "tsup",
         "dev": "tsup --watch",
